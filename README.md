@@ -34,7 +34,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=akmallxx&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=akmallxx&show_icons=true&include_all_commits=true&theme=tokyonight" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akmallxx&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=akmallxx&theme=tokyonight&hide_border=true" alt="GitHub streak" />
