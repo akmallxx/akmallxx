@@ -2,7 +2,6 @@
 
 Full-Stack Web Developer & System Implementer based in Yogyakarta, Indonesia. Currently building Hospital Management Information Systems (SIMRS), F&B Point of Sale platforms, and self-hosted infrastructure tools.
 
-- 🔭 **Currently working on:** [gangsal.shop](https://gangsal.shop) (F&B POS platform) & internal ecosystem platforms at **Blackbox Indotech**
 - 🛠️ **Day-to-day:** Maintaining enterprise healthcare systems (SIMRS), tuning Linux environments, and managing bare-metal PostgreSQL + Cloudflare Tunnel deployments
 - ⚡ **Preferences:** Lightweight native/Rust tooling, clean flat UIs, and bit-perfect audio setups
 
