@@ -2,7 +2,7 @@
 
 # Hai, saya Akmal 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Developer;Open+Source+Enthusiast;Selalu+belajar+hal+baru" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Developer;Open+Source+Enthusiast;" alt="Typing SVG" />
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=akmallxx&label=Profile%20Views&color=58a6ff&style=flat" alt="Profile views" />
