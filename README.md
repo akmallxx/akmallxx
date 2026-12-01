@@ -33,6 +33,7 @@
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akmallxx&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 <img src="https://streak-stats.demolab.com?user=akmallxx&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akmallxx&theme=tokyonight" alt="Akmal's GitHub Contribution"/>
 </div>
 
 ---
@@ -51,14 +52,5 @@ Saya senang menerima kontribusi! Kalau menemukan bug atau punya ide di salah sat
 
 # My Activity
 <!--START_SECTION:waka-->
-
-```rust
-Total Time: 68 hrs 14 mins
-
-JavaScript       38 hrs 56 mins  ##############-----------   56.81 %
-Dart             6 hrs 45 mins   ##-----------------------   09.87 %
-TypeScript       6 hrs 13 mins   ##-----------------------   09.09 %
-PHP              3 hrs 52 mins   #------------------------   05.66 %
-```
 
 <!--END_SECTION:waka-->
