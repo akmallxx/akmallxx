@@ -31,10 +31,7 @@
 ## Statistik GitHub
 
 <div align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api/?username=akmallxx&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&number_format=long&show=prs_merged_percentage,prs_reviewed&custom_title=Akmal%27s+Stats&disable_animations=true" alt="Akmal's GitHub Stats" />
-  <img height="170" src="https://streak-stats.demolab.com?user=akmallxx&theme=tokyonight&hide_border=true" alt="Akmal's GitHub Streak" />
-  <br />
-  <img width="780" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akmallxx&theme=tokyonight" alt="Akmal's GitHub Contributions" />
+  <img width="780" src="https://akmalazahwa.my.id/api/github-stats/card?type=overview&theme=slate&locale=en&hideBorder=1&includePrivate=1&includeForks=1&key=WGgf229NbPAbFteOMBTn5-u1BiKVjuz0" alt="Akmal's GitHub Contributions" />
 </div>
 
 ---
