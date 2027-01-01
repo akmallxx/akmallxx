@@ -12,22 +12,6 @@
 
 </div>
 
-## 🛠️ Tech Stack
-
-**Language & Framework**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,js,ts,py,html,css,react,nodejs,tailwind" alt="Languages and frameworks" />
-</p>
-
-**Tools & Database**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,mysql,postgres,figma" alt="Tools and databases" />
-</p>
-
-
-
 ## Statistik GitHub
 
 <div align="center">
@@ -47,6 +31,20 @@ Saya senang menerima kontribusi! Kalau menemukan bug atau punya ide di salah sat
 5. Buka Pull Request
 
 ---
+
+## Tech Stack
+
+**Language & Framework**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,js,ts,py,html,css,react,nodejs,tailwind" alt="Languages and frameworks" />
+</p>
+
+**Tools & Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,mysql,postgres,figma" alt="Tools and databases" />
+</p>
 
 <!--START_SECTION:waka-->
 
