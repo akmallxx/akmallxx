@@ -31,7 +31,7 @@
 ## Statistik GitHub
 
 <div align="center">
-  <img width="780" src="https://akmalazahwa.my.id/api/github-stats/card?type=overview&theme=slate&locale=en&hideBorder=1&includePrivate=1&includeForks=1&key=WGgf229NbPAbFteOMBTn5-u1BiKVjuz0" alt="Akmal's GitHub Contributions" />
+  <img width='780' src="https://akmalazahwa.my.id/api/github-stats/card?type=full&theme=slate&radius=6&hideBorder=1&accentColor=6892EE&langsCount=6&key=Pyg0hNeLZfIMtZdtmSkmekLHNIfaS9aN" alt="GitHub full (@akmallxx)" />
 </div>
 
 ---
