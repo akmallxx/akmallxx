@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hai, saya Akmal 👋
+# Hi, I'am Akmal 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Software+Developer;Open+Source+Enthusiast;" alt="Typing SVG" />
 
@@ -48,7 +48,6 @@ Saya senang menerima kontribusi! Kalau menemukan bug atau punya ide di salah sat
 
 ---
 
-# My Activity
 <!--START_SECTION:waka-->
 
 <!--END_SECTION:waka-->
